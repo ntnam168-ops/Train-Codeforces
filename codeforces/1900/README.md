@@ -2,6 +2,8 @@
 
 | # | Title | Solution | Tags | Submitted |
 |:-:|-------|----------|------|-----------|
+| 19 | [D - Spongebob and Squares](https://codeforces.com/contest/599/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/599/submission/400334364) | `brute force` `math` `*1900` | Nov/29/2026 10:26 PM |
+| 18 | [D - Chocolate](https://codeforces.com/contest/490/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/490/submission/400268921) | `brute force` `dfs and similar` `math` `meet-in-the-middle` `number theory` `*1900` | Nov/29/2026 08:04 AM |
 | 17 | [E - Tree Queries](https://codeforces.com/contest/1328/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1328/submission/399981622) | `dfs and similar` `graphs` `trees` `*1900` | Nov/27/2026 04:21 PM |
 | 16 | [D - Array Division](https://codeforces.com/contest/808/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/808/submission/399615108) | `binary search` `data structures` `implementation` `*1900` | Nov/23/2026 09:56 PM |
 | 15 | [C - Array](https://codeforces.com/contest/57/problem/C) | [C++17 (GCC 7-32)](https://codeforces.com/contest/57/submission/399407137) | `combinatorics` `math` `*1900` | Nov/22/2026 02:06 AM |

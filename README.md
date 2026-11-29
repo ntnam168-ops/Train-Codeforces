@@ -18,6 +18,9 @@ A repository to keep track of problem solving practice, containing solutions fro
 
 | # | Title | Solution | Tags | Submitted |
 |:-:|-------|----------|------|-----------|
+| 53 | [E - Number With The Given Amount Of Divisors](https://codeforces.com/contest/27/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/27/submission/400335205) | `brute force` `dp` `number theory` `*2000` | Nov/29/2026 10:35 PM |
+| 52 | [D - Spongebob and Squares](https://codeforces.com/contest/599/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/599/submission/400334364) | `brute force` `math` `*1900` | Nov/29/2026 10:26 PM |
+| 51 | [D - Chocolate](https://codeforces.com/contest/490/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/490/submission/400268921) | `brute force` `dfs and similar` `math` `meet-in-the-middle` `number theory` `*1900` | Nov/29/2026 08:04 AM |
 | 50 | [E - Wooden Game](https://codeforces.com/contest/1994/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1994/submission/399987464) | `bitmasks` `greedy` `math` `trees` `*2000` | Nov/27/2026 05:34 PM |
 | 49 | [E - Tree Queries](https://codeforces.com/contest/1328/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1328/submission/399981622) | `dfs and similar` `graphs` `trees` `*1900` | Nov/27/2026 04:21 PM |
 | 48 | [B - Appleman and Tree](https://codeforces.com/contest/461/problem/B) | [C++17 (GCC 7-32)](https://codeforces.com/contest/461/submission/399871273) | `dfs and similar` `dp` `trees` `*2000` | Nov/26/2026 02:51 PM |
