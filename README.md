@@ -18,6 +18,8 @@ A repository to keep track of problem solving practice, containing solutions fro
 
 | # | Title | Solution | Tags | Submitted |
 |:-:|-------|----------|------|-----------|
+| 55 | [D - Minimax Problem](https://codeforces.com/contest/1288/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1288/submission/400427902) | `binary search` `bitmasks` `dp` `*2000` | Nov/30/2026 10:29 PM |
+| 54 | [C - Subsequences](https://codeforces.com/contest/597/problem/C) | [C++17 (GCC 7-32)](https://codeforces.com/contest/597/submission/400365926) | `data structures` `dp` `*1900` | Nov/30/2026 07:43 AM |
 | 53 | [E - Number With The Given Amount Of Divisors](https://codeforces.com/contest/27/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/27/submission/400335205) | `brute force` `dp` `number theory` `*2000` | Nov/29/2026 10:35 PM |
 | 52 | [D - Spongebob and Squares](https://codeforces.com/contest/599/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/599/submission/400334364) | `brute force` `math` `*1900` | Nov/29/2026 10:26 PM |
 | 51 | [D - Chocolate](https://codeforces.com/contest/490/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/490/submission/400268921) | `brute force` `dfs and similar` `math` `meet-in-the-middle` `number theory` `*1900` | Nov/29/2026 08:04 AM |
