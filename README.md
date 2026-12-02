@@ -18,6 +18,7 @@ A repository to keep track of problem solving practice, containing solutions fro
 
 | # | Title | Solution | Tags | Submitted |
 |:-:|-------|----------|------|-----------|
+| 59 | [E - Sausage Maximization](https://codeforces.com/contest/282/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/282/submission/400649744) | `bitmasks` `data structures` `trees` `*2200` | Dec/02/2026 11:27 PM |
 | 58 | [F - Zero Remainder Sum ](https://codeforces.com/contest/1433/problem/F) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1433/submission/400647187) | `dp` `*2100` | Dec/02/2026 11:01 PM |
 | 57 | [F - Xor-Paths](https://codeforces.com/contest/1006/problem/F) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1006/submission/400644344) | `bitmasks` `brute force` `dp` `meet-in-the-middle` `*2100` | Dec/02/2026 10:33 PM |
 | 56 | [B - World Tour](https://codeforces.com/contest/666/problem/B) | [C++17 (GCC 7-32)](https://codeforces.com/contest/666/submission/400469743) | `graphs` `shortest paths` `*2000` | Dec/01/2026 10:49 AM |
