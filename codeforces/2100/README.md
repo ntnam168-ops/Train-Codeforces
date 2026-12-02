@@ -2,6 +2,8 @@
 
 | # | Title | Solution | Tags | Submitted |
 |:-:|-------|----------|------|-----------|
+| 10 | [F - Zero Remainder Sum ](https://codeforces.com/contest/1433/problem/F) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1433/submission/400647187) | `dp` `*2100` | Dec/02/2026 11:01 PM |
+| 9 | [F - Xor-Paths](https://codeforces.com/contest/1006/problem/F) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1006/submission/400644344) | `bitmasks` `brute force` `dp` `meet-in-the-middle` `*2100` | Dec/02/2026 10:33 PM |
 | 8 | [D - GCD of an Array](https://codeforces.com/contest/1493/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1493/submission/399616570) | `brute force` `data structures` `hashing` `implementation` `math` `number theory` `sortings` `two pointers` `*2100` | Nov/23/2026 10:10 PM |
 | 7 | [B - Maximum Value](https://codeforces.com/contest/484/problem/B) | [C++17 (GCC 7-32)](https://codeforces.com/contest/484/submission/398996508) | `binary search` `math` `sortings` `two pointers` `*2100` | Nov/18/2026 08:47 AM |
 | 6 | [E - A and B and Lecture Rooms](https://codeforces.com/contest/519/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/519/submission/398885876) | `binary search` `data structures` `dfs and similar` `dp` `trees` `*2100` | Nov/17/2026 02:08 PM |

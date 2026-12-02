@@ -18,6 +18,8 @@ A repository to keep track of problem solving practice, containing solutions fro
 
 | # | Title | Solution | Tags | Submitted |
 |:-:|-------|----------|------|-----------|
+| 58 | [F - Zero Remainder Sum ](https://codeforces.com/contest/1433/problem/F) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1433/submission/400647187) | `dp` `*2100` | Dec/02/2026 11:01 PM |
+| 57 | [F - Xor-Paths](https://codeforces.com/contest/1006/problem/F) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1006/submission/400644344) | `bitmasks` `brute force` `dp` `meet-in-the-middle` `*2100` | Dec/02/2026 10:33 PM |
 | 56 | [B - World Tour](https://codeforces.com/contest/666/problem/B) | [C++17 (GCC 7-32)](https://codeforces.com/contest/666/submission/400469743) | `graphs` `shortest paths` `*2000` | Dec/01/2026 10:49 AM |
 | 55 | [D - Minimax Problem](https://codeforces.com/contest/1288/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1288/submission/400427902) | `binary search` `bitmasks` `dp` `*2000` | Nov/30/2026 10:29 PM |
 | 54 | [C - Subsequences](https://codeforces.com/contest/597/problem/C) | [C++17 (GCC 7-32)](https://codeforces.com/contest/597/submission/400365926) | `data structures` `dp` `*1900` | Nov/30/2026 07:43 AM |
