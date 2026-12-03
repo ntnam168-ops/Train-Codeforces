@@ -2,6 +2,7 @@
 
 | # | Title | Solution | Tags | Submitted |
 |:-:|-------|----------|------|-----------|
+| 6 | [E - Darth Vader and Tree](https://codeforces.com/contest/514/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/514/submission/400720740) | `dp` `matrices` `*2200` | Dec/03/2026 06:42 PM |
 | 5 | [E - Sausage Maximization](https://codeforces.com/contest/282/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/282/submission/400649744) | `bitmasks` `data structures` `trees` `*2200` | Dec/02/2026 11:27 PM |
 | 4 | [C - Game on Tree](https://codeforces.com/contest/280/problem/C) | [C++17 (GCC 7-32)](https://codeforces.com/contest/280/submission/399616911) | `implementation` `math` `probabilities` `trees` `*2200` | Nov/23/2026 10:14 PM |
 | 3 | [E - XOR and Favorite Number](https://codeforces.com/contest/617/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/617/submission/398878951) | `data structures` `*2200` | Nov/17/2026 01:31 PM |
