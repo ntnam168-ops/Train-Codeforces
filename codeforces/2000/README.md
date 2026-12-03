@@ -2,6 +2,7 @@
 
 | # | Title | Solution | Tags | Submitted |
 |:-:|-------|----------|------|-----------|
+| 17 | [E - Array Queries](https://codeforces.com/contest/797/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/797/submission/400681204) | `brute force` `data structures` `dp` `*2000` | Dec/03/2026 08:24 AM |
 | 16 | [B - World Tour](https://codeforces.com/contest/666/problem/B) | [C++17 (GCC 7-32)](https://codeforces.com/contest/666/submission/400469743) | `graphs` `shortest paths` `*2000` | Dec/01/2026 10:49 AM |
 | 15 | [D - Minimax Problem](https://codeforces.com/contest/1288/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1288/submission/400427902) | `binary search` `bitmasks` `dp` `*2000` | Nov/30/2026 10:29 PM |
 | 14 | [E - Number With The Given Amount Of Divisors](https://codeforces.com/contest/27/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/27/submission/400335205) | `brute force` `dp` `number theory` `*2000` | Nov/29/2026 10:35 PM |

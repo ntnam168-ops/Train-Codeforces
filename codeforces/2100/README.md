@@ -2,6 +2,7 @@
 
 | # | Title | Solution | Tags | Submitted |
 |:-:|-------|----------|------|-----------|
+| 11 | [D - Magic Gems](https://codeforces.com/contest/1117/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1117/submission/400682396) | `dp` `math` `matrices` `*2100` | Dec/03/2026 09:09 AM |
 | 10 | [F - Zero Remainder Sum ](https://codeforces.com/contest/1433/problem/F) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1433/submission/400647187) | `dp` `*2100` | Dec/02/2026 11:01 PM |
 | 9 | [F - Xor-Paths](https://codeforces.com/contest/1006/problem/F) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1006/submission/400644344) | `bitmasks` `brute force` `dp` `meet-in-the-middle` `*2100` | Dec/02/2026 10:33 PM |
 | 8 | [D - GCD of an Array](https://codeforces.com/contest/1493/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1493/submission/399616570) | `brute force` `data structures` `hashing` `implementation` `math` `number theory` `sortings` `two pointers` `*2100` | Nov/23/2026 10:10 PM |

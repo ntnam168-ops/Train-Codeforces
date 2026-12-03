@@ -18,6 +18,8 @@ A repository to keep track of problem solving practice, containing solutions fro
 
 | # | Title | Solution | Tags | Submitted |
 |:-:|-------|----------|------|-----------|
+| 61 | [D - Magic Gems](https://codeforces.com/contest/1117/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1117/submission/400682396) | `dp` `math` `matrices` `*2100` | Dec/03/2026 09:09 AM |
+| 60 | [E - Array Queries](https://codeforces.com/contest/797/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/797/submission/400681204) | `brute force` `data structures` `dp` `*2000` | Dec/03/2026 08:24 AM |
 | 59 | [E - Sausage Maximization](https://codeforces.com/contest/282/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/282/submission/400649744) | `bitmasks` `data structures` `trees` `*2200` | Dec/02/2026 11:27 PM |
 | 58 | [F - Zero Remainder Sum ](https://codeforces.com/contest/1433/problem/F) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1433/submission/400647187) | `dp` `*2100` | Dec/02/2026 11:01 PM |
 | 57 | [F - Xor-Paths](https://codeforces.com/contest/1006/problem/F) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1006/submission/400644344) | `bitmasks` `brute force` `dp` `meet-in-the-middle` `*2100` | Dec/02/2026 10:33 PM |
