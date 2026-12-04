@@ -18,6 +18,7 @@ A repository to keep track of problem solving practice, containing solutions fro
 
 | # | Title | Solution | Tags | Submitted |
 |:-:|-------|----------|------|-----------|
+| 63 | [E - Breaking the Wall](https://codeforces.com/contest/1674/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1674/submission/400786573) | `binary search` `brute force` `constructive algorithms` `greedy` `math` `*2000` | Dec/04/2026 08:39 AM |
 | 62 | [E - Darth Vader and Tree](https://codeforces.com/contest/514/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/514/submission/400720740) | `dp` `matrices` `*2200` | Dec/03/2026 06:42 PM |
 | 61 | [D - Magic Gems](https://codeforces.com/contest/1117/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1117/submission/400682396) | `dp` `math` `matrices` `*2100` | Dec/03/2026 09:09 AM |
 | 60 | [E - Array Queries](https://codeforces.com/contest/797/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/797/submission/400681204) | `brute force` `data structures` `dp` `*2000` | Dec/03/2026 08:24 AM |
