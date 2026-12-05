@@ -2,6 +2,7 @@
 
 | # | Title | Solution | Tags | Submitted |
 |:-:|-------|----------|------|-----------|
+| 22 | [E - Median String](https://codeforces.com/contest/1144/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1144/submission/400805791) | `bitmasks` `math` `number theory` `strings` `*1900` | Dec/04/2026 02:33 PM |
 | 21 | [B - Difference Array](https://codeforces.com/contest/1707/problem/B) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1707/submission/400803543) | `brute force` `data structures` `implementation` `sortings` `*1900` | Dec/04/2026 02:06 PM |
 | 20 | [C - Subsequences](https://codeforces.com/contest/597/problem/C) | [C++17 (GCC 7-32)](https://codeforces.com/contest/597/submission/400365926) | `data structures` `dp` `*1900` | Nov/30/2026 07:43 AM |
 | 19 | [D - Spongebob and Squares](https://codeforces.com/contest/599/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/599/submission/400334364) | `brute force` `math` `*1900` | Nov/29/2026 10:26 PM |

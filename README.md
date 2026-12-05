@@ -18,6 +18,9 @@ A repository to keep track of problem solving practice, containing solutions fro
 
 | # | Title | Solution | Tags | Submitted |
 |:-:|-------|----------|------|-----------|
+| 67 | [E - Okabe and El Psy Kongroo](https://codeforces.com/contest/821/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/821/submission/400944288) | `dp` `matrices` `*2100` | Dec/05/2026 06:38 PM |
+| 66 | [E - Mahmoud and a xor trip](https://codeforces.com/contest/766/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/766/submission/400940756) | `bitmasks` `constructive algorithms` `data structures` `dfs and similar` `dp` `math` `trees` `*2100` | Dec/05/2026 06:02 PM |
+| 65 | [E - Median String](https://codeforces.com/contest/1144/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1144/submission/400805791) | `bitmasks` `math` `number theory` `strings` `*1900` | Dec/04/2026 02:33 PM |
 | 64 | [B - Difference Array](https://codeforces.com/contest/1707/problem/B) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1707/submission/400803543) | `brute force` `data structures` `implementation` `sortings` `*1900` | Dec/04/2026 02:06 PM |
 | 63 | [E - Breaking the Wall](https://codeforces.com/contest/1674/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1674/submission/400786573) | `binary search` `brute force` `constructive algorithms` `greedy` `math` `*2000` | Dec/04/2026 08:39 AM |
 | 62 | [E - Darth Vader and Tree](https://codeforces.com/contest/514/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/514/submission/400720740) | `dp` `matrices` `*2200` | Dec/03/2026 06:42 PM |

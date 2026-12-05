@@ -2,6 +2,8 @@
 
 | # | Title | Solution | Tags | Submitted |
 |:-:|-------|----------|------|-----------|
+| 13 | [E - Okabe and El Psy Kongroo](https://codeforces.com/contest/821/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/821/submission/400944288) | `dp` `matrices` `*2100` | Dec/05/2026 06:38 PM |
+| 12 | [E - Mahmoud and a xor trip](https://codeforces.com/contest/766/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/766/submission/400940756) | `bitmasks` `constructive algorithms` `data structures` `dfs and similar` `dp` `math` `trees` `*2100` | Dec/05/2026 06:02 PM |
 | 11 | [D - Magic Gems](https://codeforces.com/contest/1117/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1117/submission/400682396) | `dp` `math` `matrices` `*2100` | Dec/03/2026 09:09 AM |
 | 10 | [F - Zero Remainder Sum ](https://codeforces.com/contest/1433/problem/F) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1433/submission/400647187) | `dp` `*2100` | Dec/02/2026 11:01 PM |
 | 9 | [F - Xor-Paths](https://codeforces.com/contest/1006/problem/F) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1006/submission/400644344) | `bitmasks` `brute force` `dp` `meet-in-the-middle` `*2100` | Dec/02/2026 10:33 PM |
