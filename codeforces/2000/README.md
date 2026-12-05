@@ -2,6 +2,7 @@
 
 | # | Title | Solution | Tags | Submitted |
 |:-:|-------|----------|------|-----------|
+| 20 | [D - The Theorem of Two Cans](https://codeforces.com/contest/2284/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/2284/submission/401027262) | `communication` `constructive algorithms` `dfs and similar` `graphs` `interactive` `math` `trees` `*2000` | Dec/06/2026 02:07 AM |
 | 19 | [C - XOR Inverse](https://codeforces.com/contest/1416/problem/C) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1416/submission/401021325) | `bitmasks` `data structures` `divide and conquer` `dp` `greedy` `math` `sortings` `strings` `trees` `*2000` | Dec/06/2026 01:19 AM |
 | 18 | [E - Breaking the Wall](https://codeforces.com/contest/1674/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1674/submission/400786573) | `binary search` `brute force` `constructive algorithms` `greedy` `math` `*2000` | Dec/04/2026 08:39 AM |
 | 17 | [E - Array Queries](https://codeforces.com/contest/797/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/797/submission/400681204) | `brute force` `data structures` `dp` `*2000` | Dec/03/2026 08:24 AM |
