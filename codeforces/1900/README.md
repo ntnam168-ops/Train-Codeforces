@@ -2,6 +2,7 @@
 
 | # | Title | Solution | Tags | Submitted |
 |:-:|-------|----------|------|-----------|
+| 23 | [G - Tree Destruction](https://codeforces.com/contest/2050/problem/G) | [C++17 (GCC 7-32)](https://codeforces.com/contest/2050/submission/400953309) | `dfs and similar` `dp` `trees` `*1900` | Dec/05/2026 08:01 PM |
 | 22 | [E - Median String](https://codeforces.com/contest/1144/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1144/submission/400805791) | `bitmasks` `math` `number theory` `strings` `*1900` | Dec/04/2026 02:33 PM |
 | 21 | [B - Difference Array](https://codeforces.com/contest/1707/problem/B) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1707/submission/400803543) | `brute force` `data structures` `implementation` `sortings` `*1900` | Dec/04/2026 02:06 PM |
 | 20 | [C - Subsequences](https://codeforces.com/contest/597/problem/C) | [C++17 (GCC 7-32)](https://codeforces.com/contest/597/submission/400365926) | `data structures` `dp` `*1900` | Nov/30/2026 07:43 AM |

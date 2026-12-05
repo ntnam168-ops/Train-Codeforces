@@ -18,6 +18,8 @@ A repository to keep track of problem solving practice, containing solutions fro
 
 | # | Title | Solution | Tags | Submitted |
 |:-:|-------|----------|------|-----------|
+| 69 | [F - One Occurrence](https://codeforces.com/contest/1000/problem/F) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1000/submission/401015744) | `data structures` `divide and conquer` `*2400` | Dec/06/2026 12:37 AM |
+| 68 | [G - Tree Destruction](https://codeforces.com/contest/2050/problem/G) | [C++17 (GCC 7-32)](https://codeforces.com/contest/2050/submission/400953309) | `dfs and similar` `dp` `trees` `*1900` | Dec/05/2026 08:01 PM |
 | 67 | [E - Okabe and El Psy Kongroo](https://codeforces.com/contest/821/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/821/submission/400944288) | `dp` `matrices` `*2100` | Dec/05/2026 06:38 PM |
 | 66 | [E - Mahmoud and a xor trip](https://codeforces.com/contest/766/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/766/submission/400940756) | `bitmasks` `constructive algorithms` `data structures` `dfs and similar` `dp` `math` `trees` `*2100` | Dec/05/2026 06:02 PM |
 | 65 | [E - Median String](https://codeforces.com/contest/1144/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1144/submission/400805791) | `bitmasks` `math` `number theory` `strings` `*1900` | Dec/04/2026 02:33 PM |
