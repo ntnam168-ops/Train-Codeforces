@@ -18,6 +18,8 @@ A repository to keep track of problem solving practice, containing solutions fro
 
 | # | Title | Solution | Tags | Submitted |
 |:-:|-------|----------|------|-----------|
+| 71 | [C - XOR Inverse](https://codeforces.com/contest/1416/problem/C) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1416/submission/401021325) | `bitmasks` `data structures` `divide and conquer` `dp` `greedy` `math` `sortings` `strings` `trees` `*2000` | Dec/06/2026 01:19 AM |
+| 70 | [C - Circular RMQ](https://codeforces.com/contest/52/problem/C) | [C++17 (GCC 7-32)](https://codeforces.com/contest/52/submission/401017098) | `data structures` `*2200` | Dec/06/2026 12:47 AM |
 | 69 | [F - One Occurrence](https://codeforces.com/contest/1000/problem/F) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1000/submission/401015744) | `data structures` `divide and conquer` `*2400` | Dec/06/2026 12:37 AM |
 | 68 | [G - Tree Destruction](https://codeforces.com/contest/2050/problem/G) | [C++17 (GCC 7-32)](https://codeforces.com/contest/2050/submission/400953309) | `dfs and similar` `dp` `trees` `*1900` | Dec/05/2026 08:01 PM |
 | 67 | [E - Okabe and El Psy Kongroo](https://codeforces.com/contest/821/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/821/submission/400944288) | `dp` `matrices` `*2100` | Dec/05/2026 06:38 PM |

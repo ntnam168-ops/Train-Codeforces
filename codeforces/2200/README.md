@@ -2,6 +2,7 @@
 
 | # | Title | Solution | Tags | Submitted |
 |:-:|-------|----------|------|-----------|
+| 7 | [C - Circular RMQ](https://codeforces.com/contest/52/problem/C) | [C++17 (GCC 7-32)](https://codeforces.com/contest/52/submission/401017098) | `data structures` `*2200` | Dec/06/2026 12:47 AM |
 | 6 | [E - Darth Vader and Tree](https://codeforces.com/contest/514/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/514/submission/400720740) | `dp` `matrices` `*2200` | Dec/03/2026 06:42 PM |
 | 5 | [E - Sausage Maximization](https://codeforces.com/contest/282/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/282/submission/400649744) | `bitmasks` `data structures` `trees` `*2200` | Dec/02/2026 11:27 PM |
 | 4 | [C - Game on Tree](https://codeforces.com/contest/280/problem/C) | [C++17 (GCC 7-32)](https://codeforces.com/contest/280/submission/399616911) | `implementation` `math` `probabilities` `trees` `*2200` | Nov/23/2026 10:14 PM |
