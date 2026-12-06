@@ -2,6 +2,8 @@
 
 | # | Title | Solution | Tags | Submitted |
 |:-:|-------|----------|------|-----------|
+| 25 | [B - Divide and Sum](https://codeforces.com/contest/1444/problem/B) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1444/submission/401052417) | `combinatorics` `math` `sortings` `*1900` | Dec/06/2026 11:52 AM |
+| 24 | [F - Tree with Maximum Cost](https://codeforces.com/contest/1092/problem/F) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1092/submission/401051173) | `dfs and similar` `dp` `trees` `*1900` | Dec/06/2026 11:26 AM |
 | 23 | [G - Tree Destruction](https://codeforces.com/contest/2050/problem/G) | [C++17 (GCC 7-32)](https://codeforces.com/contest/2050/submission/400953309) | `dfs and similar` `dp` `trees` `*1900` | Dec/05/2026 08:01 PM |
 | 22 | [E - Median String](https://codeforces.com/contest/1144/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1144/submission/400805791) | `bitmasks` `math` `number theory` `strings` `*1900` | Dec/04/2026 02:33 PM |
 | 21 | [B - Difference Array](https://codeforces.com/contest/1707/problem/B) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1707/submission/400803543) | `brute force` `data structures` `implementation` `sortings` `*1900` | Dec/04/2026 02:06 PM |

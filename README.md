@@ -18,6 +18,8 @@ A repository to keep track of problem solving practice, containing solutions fro
 
 | # | Title | Solution | Tags | Submitted |
 |:-:|-------|----------|------|-----------|
+| 74 | [B - Divide and Sum](https://codeforces.com/contest/1444/problem/B) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1444/submission/401052417) | `combinatorics` `math` `sortings` `*1900` | Dec/06/2026 11:52 AM |
+| 73 | [F - Tree with Maximum Cost](https://codeforces.com/contest/1092/problem/F) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1092/submission/401051173) | `dfs and similar` `dp` `trees` `*1900` | Dec/06/2026 11:26 AM |
 | 72 | [D - The Theorem of Two Cans](https://codeforces.com/contest/2284/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/2284/submission/401027262) | `communication` `constructive algorithms` `dfs and similar` `graphs` `interactive` `math` `trees` `*2000` | Dec/06/2026 02:07 AM |
 | 71 | [C - XOR Inverse](https://codeforces.com/contest/1416/problem/C) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1416/submission/401021325) | `bitmasks` `data structures` `divide and conquer` `dp` `greedy` `math` `sortings` `strings` `trees` `*2000` | Dec/06/2026 01:19 AM |
 | 70 | [C - Circular RMQ](https://codeforces.com/contest/52/problem/C) | [C++17 (GCC 7-32)](https://codeforces.com/contest/52/submission/401017098) | `data structures` `*2200` | Dec/06/2026 12:47 AM |
