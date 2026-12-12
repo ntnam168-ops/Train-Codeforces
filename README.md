@@ -18,6 +18,14 @@ A repository to keep track of problem solving practice, containing solutions fro
 
 | # | Title | Solution | Tags | Submitted |
 |:-:|-------|----------|------|-----------|
+| 82 | [D - LCIS](https://codeforces.com/contest/10/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/10/submission/401825662) | `dp` `*2800` | Dec/12/2026 12:20 PM |
+| 81 | [D - Cleaning](https://codeforces.com/contest/1474/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1474/submission/401518183) | `data structures` `dp` `greedy` `math` `*2200` | Dec/10/2026 11:41 AM |
+| 80 | [E - Prefix GCD](https://codeforces.com/contest/2013/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/2013/submission/401476915) | `brute force` `dp` `greedy` `math` `number theory` `*2200` | Dec/09/2026 11:34 PM |
+| 79 | [C - Sequence](https://codeforces.com/contest/13/problem/C) | [C++17 (GCC 7-32)](https://codeforces.com/contest/13/submission/401334238) | `dp` `sortings` `*2200` | Dec/08/2026 11:13 PM |
+| 78 | [D - Pair of Numbers](https://codeforces.com/contest/359/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/359/submission/401328514) | `binary search` `brute force` `data structures` `math` `two pointers` `*2000` | Dec/08/2026 10:37 PM |
+| 77 | [E - Increasing Frequency](https://codeforces.com/contest/1082/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1082/submission/401170044) | `binary search` `dp` `greedy` `*2000` | Dec/07/2026 03:08 PM |
+| 76 | [E - Divide Square](https://codeforces.com/contest/1401/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1401/submission/401151640) | `data structures` `geometry` `implementation` `sortings` `*2400` | Dec/07/2026 10:47 AM |
+| 75 | [G - GCD Counting](https://codeforces.com/contest/990/problem/G) | [C++17 (GCC 7-32)](https://codeforces.com/contest/990/submission/401109983) | `divide and conquer` `dp` `dsu` `number theory` `trees` `*2400` | Dec/06/2026 10:48 PM |
 | 74 | [B - Divide and Sum](https://codeforces.com/contest/1444/problem/B) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1444/submission/401052417) | `combinatorics` `math` `sortings` `*1900` | Dec/06/2026 11:52 AM |
 | 73 | [F - Tree with Maximum Cost](https://codeforces.com/contest/1092/problem/F) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1092/submission/401051173) | `dfs and similar` `dp` `trees` `*1900` | Dec/06/2026 11:26 AM |
 | 72 | [D - The Theorem of Two Cans](https://codeforces.com/contest/2284/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/2284/submission/401027262) | `communication` `constructive algorithms` `dfs and similar` `graphs` `interactive` `math` `trees` `*2000` | Dec/06/2026 02:07 AM |

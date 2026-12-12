@@ -2,6 +2,9 @@
 
 | # | Title | Solution | Tags | Submitted |
 |:-:|-------|----------|------|-----------|
+| 10 | [D - Cleaning](https://codeforces.com/contest/1474/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1474/submission/401518183) | `data structures` `dp` `greedy` `math` `*2200` | Dec/10/2026 11:41 AM |
+| 9 | [E - Prefix GCD](https://codeforces.com/contest/2013/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/2013/submission/401476915) | `brute force` `dp` `greedy` `math` `number theory` `*2200` | Dec/09/2026 11:34 PM |
+| 8 | [C - Sequence](https://codeforces.com/contest/13/problem/C) | [C++17 (GCC 7-32)](https://codeforces.com/contest/13/submission/401334238) | `dp` `sortings` `*2200` | Dec/08/2026 11:13 PM |
 | 7 | [C - Circular RMQ](https://codeforces.com/contest/52/problem/C) | [C++17 (GCC 7-32)](https://codeforces.com/contest/52/submission/401017098) | `data structures` `*2200` | Dec/06/2026 12:47 AM |
 | 6 | [E - Darth Vader and Tree](https://codeforces.com/contest/514/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/514/submission/400720740) | `dp` `matrices` `*2200` | Dec/03/2026 06:42 PM |
 | 5 | [E - Sausage Maximization](https://codeforces.com/contest/282/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/282/submission/400649744) | `bitmasks` `data structures` `trees` `*2200` | Dec/02/2026 11:27 PM |
