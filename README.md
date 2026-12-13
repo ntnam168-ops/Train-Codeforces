@@ -18,6 +18,10 @@ A repository to keep track of problem solving practice, containing solutions fro
 
 | # | Title | Solution | Tags | Submitted |
 |:-:|-------|----------|------|-----------|
+| 86 | [E - Chain Reaction](https://codeforces.com/contest/1954/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1954/submission/402042489) | `binary search` `data structures` `dsu` `greedy` `implementation` `math` `number theory` `*2200` | Dec/14/2026 03:11 AM |
+| 85 | [E - Max to the Right of Min](https://codeforces.com/contest/1849/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1849/submission/402040859) | `binary search` `data structures` `divide and conquer` `dp` `dsu` `two pointers` `*2300` | Dec/14/2026 02:47 AM |
+| 84 | [B - Make Them Equal](https://codeforces.com/contest/1416/problem/B) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1416/submission/402027722) | `constructive algorithms` `greedy` `math` `*2000` | Dec/14/2026 12:27 AM |
+| 83 | [D - Funny Game](https://codeforces.com/contest/1994/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1994/submission/402026802) | `constructive algorithms` `dsu` `graphs` `greedy` `math` `number theory` `trees` `*1900` | Dec/14/2026 12:19 AM |
 | 82 | [D - LCIS](https://codeforces.com/contest/10/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/10/submission/401825662) | `dp` `*2800` | Dec/12/2026 12:20 PM |
 | 81 | [D - Cleaning](https://codeforces.com/contest/1474/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1474/submission/401518183) | `data structures` `dp` `greedy` `math` `*2200` | Dec/10/2026 11:41 AM |
 | 80 | [E - Prefix GCD](https://codeforces.com/contest/2013/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/2013/submission/401476915) | `brute force` `dp` `greedy` `math` `number theory` `*2200` | Dec/09/2026 11:34 PM |

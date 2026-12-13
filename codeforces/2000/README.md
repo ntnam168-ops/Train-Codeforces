@@ -2,6 +2,7 @@
 
 | # | Title | Solution | Tags | Submitted |
 |:-:|-------|----------|------|-----------|
+| 23 | [B - Make Them Equal](https://codeforces.com/contest/1416/problem/B) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1416/submission/402027722) | `constructive algorithms` `greedy` `math` `*2000` | Dec/14/2026 12:27 AM |
 | 22 | [D - Pair of Numbers](https://codeforces.com/contest/359/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/359/submission/401328514) | `binary search` `brute force` `data structures` `math` `two pointers` `*2000` | Dec/08/2026 10:37 PM |
 | 21 | [E - Increasing Frequency](https://codeforces.com/contest/1082/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1082/submission/401170044) | `binary search` `dp` `greedy` `*2000` | Dec/07/2026 03:08 PM |
 | 20 | [D - The Theorem of Two Cans](https://codeforces.com/contest/2284/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/2284/submission/401027262) | `communication` `constructive algorithms` `dfs and similar` `graphs` `interactive` `math` `trees` `*2000` | Dec/06/2026 02:07 AM |
