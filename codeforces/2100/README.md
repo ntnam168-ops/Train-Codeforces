@@ -2,6 +2,7 @@
 
 | # | Title | Solution | Tags | Submitted |
 |:-:|-------|----------|------|-----------|
+| 14 | [D - 01 Tree](https://codeforces.com/contest/1919/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1919/submission/402075774) | `constructive algorithms` `data structures` `dsu` `greedy` `sortings` `trees` `*2100` | Dec/14/2026 02:29 PM |
 | 13 | [E - Okabe and El Psy Kongroo](https://codeforces.com/contest/821/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/821/submission/400944288) | `dp` `matrices` `*2100` | Dec/05/2026 06:38 PM |
 | 12 | [E - Mahmoud and a xor trip](https://codeforces.com/contest/766/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/766/submission/400940756) | `bitmasks` `constructive algorithms` `data structures` `dfs and similar` `dp` `math` `trees` `*2100` | Dec/05/2026 06:02 PM |
 | 11 | [D - Magic Gems](https://codeforces.com/contest/1117/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1117/submission/400682396) | `dp` `math` `matrices` `*2100` | Dec/03/2026 09:09 AM |
