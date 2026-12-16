@@ -18,6 +18,8 @@ A repository to keep track of problem solving practice, containing solutions fro
 
 | # | Title | Solution | Tags | Submitted |
 |:-:|-------|----------|------|-----------|
+| 92 | [D - Ring Road 2](https://codeforces.com/contest/27/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/27/submission/402505693) | `2-sat` `dfs and similar` `dsu` `graphs` `*2200` | Dec/17/2026 01:39 AM |
+| 91 | [E - Clean Substrings](https://codeforces.com/contest/2267/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/2267/submission/402469225) | `combinatorics` `data structures` `math` `*2000` | Dec/16/2026 08:40 PM |
 | 90 | [E - Porcelain](https://codeforces.com/contest/148/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/148/submission/402399437) | `dp` `*1900` | Dec/16/2026 09:44 AM |
 | 89 | [D - TediousLee](https://codeforces.com/contest/1369/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1369/submission/402398805) | `dp` `graphs` `greedy` `math` `trees` `*1900` | Dec/16/2026 09:31 AM |
 | 88 | [D - 01 Tree](https://codeforces.com/contest/1919/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1919/submission/402075774) | `constructive algorithms` `data structures` `dsu` `greedy` `sortings` `trees` `*2100` | Dec/14/2026 02:29 PM |

@@ -2,6 +2,7 @@
 
 | # | Title | Solution | Tags | Submitted |
 |:-:|-------|----------|------|-----------|
+| 25 | [E - Clean Substrings](https://codeforces.com/contest/2267/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/2267/submission/402469225) | `combinatorics` `data structures` `math` `*2000` | Dec/16/2026 08:40 PM |
 | 24 | [F - Three Paths on a Tree](https://codeforces.com/contest/1294/problem/F) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1294/submission/402056760) | `dfs and similar` `dp` `greedy` `trees` `*2000` | Dec/14/2026 09:35 AM |
 | 23 | [B - Make Them Equal](https://codeforces.com/contest/1416/problem/B) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1416/submission/402027722) | `constructive algorithms` `greedy` `math` `*2000` | Dec/14/2026 12:27 AM |
 | 22 | [D - Pair of Numbers](https://codeforces.com/contest/359/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/359/submission/401328514) | `binary search` `brute force` `data structures` `math` `two pointers` `*2000` | Dec/08/2026 10:37 PM |

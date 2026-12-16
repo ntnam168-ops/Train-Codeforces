@@ -2,6 +2,7 @@
 
 | # | Title | Solution | Tags | Submitted |
 |:-:|-------|----------|------|-----------|
+| 12 | [D - Ring Road 2](https://codeforces.com/contest/27/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/27/submission/402505693) | `2-sat` `dfs and similar` `dsu` `graphs` `*2200` | Dec/17/2026 01:39 AM |
 | 11 | [E - Chain Reaction](https://codeforces.com/contest/1954/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1954/submission/402042489) | `binary search` `data structures` `dsu` `greedy` `implementation` `math` `number theory` `*2200` | Dec/14/2026 03:11 AM |
 | 10 | [D - Cleaning](https://codeforces.com/contest/1474/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1474/submission/401518183) | `data structures` `dp` `greedy` `math` `*2200` | Dec/10/2026 11:41 AM |
 | 9 | [E - Prefix GCD](https://codeforces.com/contest/2013/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/2013/submission/401476915) | `brute force` `dp` `greedy` `math` `number theory` `*2200` | Dec/09/2026 11:34 PM |
