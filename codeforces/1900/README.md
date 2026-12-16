@@ -2,6 +2,8 @@
 
 | # | Title | Solution | Tags | Submitted |
 |:-:|-------|----------|------|-----------|
+| 28 | [E - Porcelain](https://codeforces.com/contest/148/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/148/submission/402399437) | `dp` `*1900` | Dec/16/2026 09:44 AM |
+| 27 | [D - TediousLee](https://codeforces.com/contest/1369/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1369/submission/402398805) | `dp` `graphs` `greedy` `math` `trees` `*1900` | Dec/16/2026 09:31 AM |
 | 26 | [D - Funny Game](https://codeforces.com/contest/1994/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1994/submission/402026802) | `constructive algorithms` `dsu` `graphs` `greedy` `math` `number theory` `trees` `*1900` | Dec/14/2026 12:19 AM |
 | 25 | [B - Divide and Sum](https://codeforces.com/contest/1444/problem/B) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1444/submission/401052417) | `combinatorics` `math` `sortings` `*1900` | Dec/06/2026 11:52 AM |
 | 24 | [F - Tree with Maximum Cost](https://codeforces.com/contest/1092/problem/F) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1092/submission/401051173) | `dfs and similar` `dp` `trees` `*1900` | Dec/06/2026 11:26 AM |

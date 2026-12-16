@@ -18,6 +18,8 @@ A repository to keep track of problem solving practice, containing solutions fro
 
 | # | Title | Solution | Tags | Submitted |
 |:-:|-------|----------|------|-----------|
+| 90 | [E - Porcelain](https://codeforces.com/contest/148/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/148/submission/402399437) | `dp` `*1900` | Dec/16/2026 09:44 AM |
+| 89 | [D - TediousLee](https://codeforces.com/contest/1369/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1369/submission/402398805) | `dp` `graphs` `greedy` `math` `trees` `*1900` | Dec/16/2026 09:31 AM |
 | 88 | [D - 01 Tree](https://codeforces.com/contest/1919/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1919/submission/402075774) | `constructive algorithms` `data structures` `dsu` `greedy` `sortings` `trees` `*2100` | Dec/14/2026 02:29 PM |
 | 87 | [F - Three Paths on a Tree](https://codeforces.com/contest/1294/problem/F) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1294/submission/402056760) | `dfs and similar` `dp` `greedy` `trees` `*2000` | Dec/14/2026 09:35 AM |
 | 86 | [E - Chain Reaction](https://codeforces.com/contest/1954/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1954/submission/402042489) | `binary search` `data structures` `dsu` `greedy` `implementation` `math` `number theory` `*2200` | Dec/14/2026 03:11 AM |
