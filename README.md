@@ -18,6 +18,7 @@ A repository to keep track of problem solving practice, containing solutions fro
 
 | # | Title | Solution | Tags | Submitted |
 |:-:|-------|----------|------|-----------|
+| 97 | [C - Engineer Artem](https://codeforces.com/contest/1438/problem/C) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1438/submission/402549344) | `2-sat` `chinese remainder theorem` `constructive algorithms` `fft` `flows` `*2000` | Dec/17/2026 02:37 PM |
 | 96 | [D - Cyclic MEX](https://codeforces.com/contest/1905/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1905/submission/402535095) | `data structures` `implementation` `math` `two pointers` `*2000` | Dec/17/2026 11:50 AM |
 | 95 | [D - Discrete Centrifugal Jumps](https://codeforces.com/contest/1407/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1407/submission/402532291) | `data structures` `dp` `graphs` `*2200` | Dec/17/2026 11:00 AM |
 | 94 | [E - Lucky Queries](https://codeforces.com/contest/145/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/145/submission/402528668) | `data structures` `*2400` | Dec/17/2026 09:48 AM |
