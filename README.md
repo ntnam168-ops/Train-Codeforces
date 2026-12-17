@@ -18,6 +18,8 @@ A repository to keep track of problem solving practice, containing solutions fro
 
 | # | Title | Solution | Tags | Submitted |
 |:-:|-------|----------|------|-----------|
+| 96 | [D - Cyclic MEX](https://codeforces.com/contest/1905/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1905/submission/402535095) | `data structures` `implementation` `math` `two pointers` `*2000` | Dec/17/2026 11:50 AM |
+| 95 | [D - Discrete Centrifugal Jumps](https://codeforces.com/contest/1407/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1407/submission/402532291) | `data structures` `dp` `graphs` `*2200` | Dec/17/2026 11:00 AM |
 | 94 | [E - Lucky Queries](https://codeforces.com/contest/145/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/145/submission/402528668) | `data structures` `*2400` | Dec/17/2026 09:48 AM |
 | 93 | [H - ±1](https://codeforces.com/contest/1971/problem/H) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1971/submission/402527472) | `2-sat` `dfs and similar` `graphs` `*2100` | Dec/17/2026 09:17 AM |
 | 92 | [D - Ring Road 2](https://codeforces.com/contest/27/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/27/submission/402505693) | `2-sat` `dfs and similar` `dsu` `graphs` `*2200` | Dec/17/2026 01:39 AM |
