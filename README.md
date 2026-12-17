@@ -18,6 +18,7 @@ A repository to keep track of problem solving practice, containing solutions fro
 
 | # | Title | Solution | Tags | Submitted |
 |:-:|-------|----------|------|-----------|
+| 94 | [E - Lucky Queries](https://codeforces.com/contest/145/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/145/submission/402528668) | `data structures` `*2400` | Dec/17/2026 09:48 AM |
 | 93 | [H - ±1](https://codeforces.com/contest/1971/problem/H) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1971/submission/402527472) | `2-sat` `dfs and similar` `graphs` `*2100` | Dec/17/2026 09:17 AM |
 | 92 | [D - Ring Road 2](https://codeforces.com/contest/27/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/27/submission/402505693) | `2-sat` `dfs and similar` `dsu` `graphs` `*2200` | Dec/17/2026 01:39 AM |
 | 91 | [E - Clean Substrings](https://codeforces.com/contest/2267/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/2267/submission/402469225) | `combinatorics` `data structures` `math` `*2000` | Dec/16/2026 08:40 PM |

@@ -2,6 +2,7 @@
 
 | # | Title | Solution | Tags | Submitted |
 |:-:|-------|----------|------|-----------|
+| 7 | [E - Lucky Queries](https://codeforces.com/contest/145/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/145/submission/402528668) | `data structures` `*2400` | Dec/17/2026 09:48 AM |
 | 6 | [E - Divide Square](https://codeforces.com/contest/1401/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1401/submission/401151640) | `data structures` `geometry` `implementation` `sortings` `*2400` | Dec/07/2026 10:47 AM |
 | 5 | [G - GCD Counting](https://codeforces.com/contest/990/problem/G) | [C++17 (GCC 7-32)](https://codeforces.com/contest/990/submission/401109983) | `divide and conquer` `dp` `dsu` `number theory` `trees` `*2400` | Dec/06/2026 10:48 PM |
 | 4 | [F - One Occurrence](https://codeforces.com/contest/1000/problem/F) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1000/submission/401015744) | `data structures` `divide and conquer` `*2400` | Dec/06/2026 12:37 AM |
