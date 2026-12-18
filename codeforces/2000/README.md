@@ -2,6 +2,7 @@
 
 | # | Title | Solution | Tags | Submitted |
 |:-:|-------|----------|------|-----------|
+| 30 | [G - Drowning](https://codeforces.com/contest/2227/problem/G) | [C++17 (GCC 7-32)](https://codeforces.com/contest/2227/submission/402734434) | `binary search` `data structures` `math` `*2000` | Dec/19/2026 01:02 AM |
 | 29 | [D - Closest Equals](https://codeforces.com/contest/522/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/522/submission/402647786) | `*special` `data structures` `*2000` | Dec/18/2026 10:52 AM |
 | 28 | [B - Two Sets](https://codeforces.com/contest/468/problem/B) | [C++17 (GCC 7-32)](https://codeforces.com/contest/468/submission/402595244) | `2-sat` `dfs and similar` `dsu` `graph matchings` `greedy` `*2000` | Dec/17/2026 10:03 PM |
 | 27 | [C - Engineer Artem](https://codeforces.com/contest/1438/problem/C) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1438/submission/402549344) | `2-sat` `chinese remainder theorem` `constructive algorithms` `fft` `flows` `*2000` | Dec/17/2026 02:37 PM |

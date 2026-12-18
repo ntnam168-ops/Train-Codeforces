@@ -2,6 +2,7 @@
 
 | # | Title | Solution | Tags | Submitted |
 |:-:|-------|----------|------|-----------|
+| 16 | [E - Anton and Tree](https://codeforces.com/contest/734/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/734/submission/402730414) | `dfs and similar` `dp` `trees` `*2100` | Dec/19/2026 12:25 AM |
 | 15 | [H - ±1](https://codeforces.com/contest/1971/problem/H) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1971/submission/402527472) | `2-sat` `dfs and similar` `graphs` `*2100` | Dec/17/2026 09:17 AM |
 | 14 | [D - 01 Tree](https://codeforces.com/contest/1919/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1919/submission/402075774) | `constructive algorithms` `data structures` `dsu` `greedy` `sortings` `trees` `*2100` | Dec/14/2026 02:29 PM |
 | 13 | [E - Okabe and El Psy Kongroo](https://codeforces.com/contest/821/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/821/submission/400944288) | `dp` `matrices` `*2100` | Dec/05/2026 06:38 PM |

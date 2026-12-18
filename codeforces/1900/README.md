@@ -2,6 +2,7 @@
 
 | # | Title | Solution | Tags | Submitted |
 |:-:|-------|----------|------|-----------|
+| 30 | [D - Alyona and a tree](https://codeforces.com/contest/740/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/740/submission/402728245) | `binary search` `data structures` `dfs and similar` `graph matchings` `graphs` `*1900` | Dec/19/2026 12:06 AM |
 | 29 | [D - Mike and Feet](https://codeforces.com/contest/548/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/548/submission/402666451) | `binary search` `data structures` `dp` `*1900` | Dec/18/2026 02:48 PM |
 | 28 | [E - Porcelain](https://codeforces.com/contest/148/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/148/submission/402399437) | `dp` `*1900` | Dec/16/2026 09:44 AM |
 | 27 | [D - TediousLee](https://codeforces.com/contest/1369/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1369/submission/402398805) | `dp` `graphs` `greedy` `math` `trees` `*1900` | Dec/16/2026 09:31 AM |

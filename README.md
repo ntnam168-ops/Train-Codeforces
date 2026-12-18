@@ -18,6 +18,9 @@ A repository to keep track of problem solving practice, containing solutions fro
 
 | # | Title | Solution | Tags | Submitted |
 |:-:|-------|----------|------|-----------|
+| 107 | [G - Drowning](https://codeforces.com/contest/2227/problem/G) | [C++17 (GCC 7-32)](https://codeforces.com/contest/2227/submission/402734434) | `binary search` `data structures` `math` `*2000` | Dec/19/2026 01:02 AM |
+| 106 | [E - Anton and Tree](https://codeforces.com/contest/734/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/734/submission/402730414) | `dfs and similar` `dp` `trees` `*2100` | Dec/19/2026 12:25 AM |
+| 105 | [D - Alyona and a tree](https://codeforces.com/contest/740/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/740/submission/402728245) | `binary search` `data structures` `dfs and similar` `graph matchings` `graphs` `*1900` | Dec/19/2026 12:06 AM |
 | 104 | [E - Mike and Foam](https://codeforces.com/contest/548/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/548/submission/402725108) | `combinatorics` `dp` `math` `number theory` `*2300` | Dec/18/2026 11:39 PM |
 | 103 | [D - Mike and Feet](https://codeforces.com/contest/548/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/548/submission/402666451) | `binary search` `data structures` `dp` `*1900` | Dec/18/2026 02:48 PM |
 | 102 | [D - Road Improvement](https://codeforces.com/contest/543/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/543/submission/402664991) | `dp` `trees` `*2300` | Dec/18/2026 02:32 PM |
