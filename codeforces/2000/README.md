@@ -2,6 +2,7 @@
 
 | # | Title | Solution | Tags | Submitted |
 |:-:|-------|----------|------|-----------|
+| 28 | [B - Two Sets](https://codeforces.com/contest/468/problem/B) | [C++17 (GCC 7-32)](https://codeforces.com/contest/468/submission/402595244) | `2-sat` `dfs and similar` `dsu` `graph matchings` `greedy` `*2000` | Dec/17/2026 10:03 PM |
 | 27 | [C - Engineer Artem](https://codeforces.com/contest/1438/problem/C) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1438/submission/402549344) | `2-sat` `chinese remainder theorem` `constructive algorithms` `fft` `flows` `*2000` | Dec/17/2026 02:37 PM |
 | 26 | [D - Cyclic MEX](https://codeforces.com/contest/1905/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1905/submission/402535095) | `data structures` `implementation` `math` `two pointers` `*2000` | Dec/17/2026 11:50 AM |
 | 25 | [E - Clean Substrings](https://codeforces.com/contest/2267/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/2267/submission/402469225) | `combinatorics` `data structures` `math` `*2000` | Dec/16/2026 08:40 PM |

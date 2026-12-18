@@ -18,6 +18,9 @@ A repository to keep track of problem solving practice, containing solutions fro
 
 | # | Title | Solution | Tags | Submitted |
 |:-:|-------|----------|------|-----------|
+| 100 | [G - Mass Change Queries](https://codeforces.com/contest/911/problem/G) | [C++17 (GCC 7-32)](https://codeforces.com/contest/911/submission/402646887) | `data structures` `*2500` | Dec/18/2026 10:37 AM |
+| 99 | [D - Kingdom and its Cities](https://codeforces.com/contest/613/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/613/submission/402607634) | `dfs and similar` `divide and conquer` `dp` `graphs` `sortings` `trees` `*2800` | Dec/17/2026 11:52 PM |
+| 98 | [B - Two Sets](https://codeforces.com/contest/468/problem/B) | [C++17 (GCC 7-32)](https://codeforces.com/contest/468/submission/402595244) | `2-sat` `dfs and similar` `dsu` `graph matchings` `greedy` `*2000` | Dec/17/2026 10:03 PM |
 | 97 | [C - Engineer Artem](https://codeforces.com/contest/1438/problem/C) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1438/submission/402549344) | `2-sat` `chinese remainder theorem` `constructive algorithms` `fft` `flows` `*2000` | Dec/17/2026 02:37 PM |
 | 96 | [D - Cyclic MEX](https://codeforces.com/contest/1905/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1905/submission/402535095) | `data structures` `implementation` `math` `two pointers` `*2000` | Dec/17/2026 11:50 AM |
 | 95 | [D - Discrete Centrifugal Jumps](https://codeforces.com/contest/1407/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1407/submission/402532291) | `data structures` `dp` `graphs` `*2200` | Dec/17/2026 11:00 AM |
