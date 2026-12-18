@@ -18,6 +18,9 @@ A repository to keep track of problem solving practice, containing solutions fro
 
 | # | Title | Solution | Tags | Submitted |
 |:-:|-------|----------|------|-----------|
+| 104 | [E - Mike and Foam](https://codeforces.com/contest/548/problem/E) | [C++17 (GCC 7-32)](https://codeforces.com/contest/548/submission/402725108) | `combinatorics` `dp` `math` `number theory` `*2300` | Dec/18/2026 11:39 PM |
+| 103 | [D - Mike and Feet](https://codeforces.com/contest/548/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/548/submission/402666451) | `binary search` `data structures` `dp` `*1900` | Dec/18/2026 02:48 PM |
+| 102 | [D - Road Improvement](https://codeforces.com/contest/543/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/543/submission/402664991) | `dp` `trees` `*2300` | Dec/18/2026 02:32 PM |
 | 101 | [D - Closest Equals](https://codeforces.com/contest/522/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/522/submission/402647786) | `*special` `data structures` `*2000` | Dec/18/2026 10:52 AM |
 | 100 | [G - Mass Change Queries](https://codeforces.com/contest/911/problem/G) | [C++17 (GCC 7-32)](https://codeforces.com/contest/911/submission/402646887) | `data structures` `*2500` | Dec/18/2026 10:37 AM |
 | 99 | [D - Kingdom and its Cities](https://codeforces.com/contest/613/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/613/submission/402607634) | `dfs and similar` `divide and conquer` `dp` `graphs` `sortings` `trees` `*2800` | Dec/17/2026 11:52 PM |
